@@ -1,0 +1,11 @@
+## 안녕하세요
+LLM을 활용한 서비스를 만들고, 결과를 측정해 개선하는 개발자입니다.
+
+### 서비스·플랫폼
+- **[Forge](https://github.com/MumuKim0212/forge-agent-platform)**: 자연어 요청을 샌드박스 빌드, 정책 검사, 승인, 배포로 잇는 사내 개발 플랫폼
+- **[DBot](https://github.com/MumuKim0212/DBot)**: SQL 검증과 읽기 전용 실행을 갖춘 Text-to-SQL 도구
+
+### RAG·평가
+- **[rag-labkit](https://github.com/MumuKim0212/rag-labkit)** / **[rag-labkit-ko](https://github.com/MumuKim0212/rag-labkit-ko)**: RAG 실험 도구와 한국어 PDF 참조 구현. 시험 79문항에서 완전 정답률 0.620 → 0.797
+- **[agent-assist-gate](https://github.com/MumuKim0212/agent-assist-gate)**: 검색 점수로 답변·되묻기·거절을 정하는 상담원 업무 보조 서비스
+- **[Text-to-SQL 비교 실험](https://github.com/MumuKim0212/text2sql-rag-vs-finetune)**: 7B 로컬 모델에 파인튜닝과 RAG를 적용해 Spider dev 정확도 72.7% → 76.7%
